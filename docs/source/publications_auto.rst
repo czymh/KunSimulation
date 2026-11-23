@@ -25,12 +25,12 @@
 #. | **CSST cosmological emulator II: Generalized accurate halo mass function emulation**
    | Zhao Chen, Yu Yu
    | `2025SCPMA..6809513C <https://scixplorer.org/abs/2025SCPMA..6809513C/abstract>`_
-#. | **The Jiutian simulations for the CSST extra-galactic surveys**
-   | Jiaxin Han, Ming Li, Wenkang Jiang, Zhao Chen, Huiyuan Wang, Chengliang Wei, Feihong He, Jianhua He, Jiajun Zhang, Yu Liu, Weiguang Cui, Yizhou Gu, Qi Guo, Yipeng Jing, Xi Kang, Guoliang Li, Xiong Luo, Yu Luo, Wenxiang Pei, Yisheng Qiu, Zhenlin Tan, Lizhi Xie, Xiaohu Yang, Haoran Yu, Yu Yu, Jiale Zhou
-   | `2025SCPMA..6809511H <https://scixplorer.org/abs/2025SCPMA..6809511H/abstract>`_
 #. | **CSST cosmological emulator I: Matter power spectrum emulation with one percent accuracy to k = 10h Mpc<SUP>−1</SUP>**
    | Zhao Chen, Yu Yu, Jiaxin Han, Yipeng Jing
    | `2025SCPMA..6889512C <https://scixplorer.org/abs/2025SCPMA..6889512C/abstract>`_
+#. | **The Jiutian simulations for the CSST extra-galactic surveys**
+   | Jiaxin Han, Ming Li, Wenkang Jiang, Zhao Chen, Huiyuan Wang, Chengliang Wei, Feihong He, Jianhua He, Jiajun Zhang, Yu Liu, Weiguang Cui, Yizhou Gu, Qi Guo, Yipeng Jing, Xi Kang, Guoliang Li, Xiong Luo, Yu Luo, Wenxiang Pei, Yisheng Qiu, Zhenlin Tan, Lizhi Xie, Xiaohu Yang, Haoran Yu, Yu Yu, Jiale Zhou
+   | `2025SCPMA..6809511H <https://scixplorer.org/abs/2025SCPMA..6809511H/abstract>`_
 #. | **Artifacts in Halo Shapes: Imprints of the Initial Condition**
    | Yu Yu, Zhao Chen
    | `2025arXiv250716745Y <https://scixplorer.org/abs/2025arXiv250716745Y/abstract>`_
