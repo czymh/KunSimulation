@@ -60,4 +60,5 @@ Contents
 Acknowledgement
 ---------------
 
+If you use the **Kun Universe** data products in your research, please cite papers listed in the :doc:`citation` section.
 Feel free to contact <chyiru@sjtu.edu.cn> or leave an issue on the GitHub if you have any questions.

@@ -64,9 +64,28 @@ If you have used data from the **Kun** simulation suite, you may consider citing
 }
 
 
+If you have used data from the **Kun** dynamic dark energy extension (dde) suite, you may consider citing the extended paper:
 
+.. code-block:: bibtex
 
-
+    @ARTICLE{2026JCAP...06..086C,
+             author = {{Chen}, Zhao and {Yu}, Yu},
+              title = "{Extending CSST Emulator to post-DESI era}",
+            journal = {\jcap},
+           keywords = {power spectrum, cosmological simulations, cosmological parameters from LSS, Cosmology and Nongalactic Astrophysics},
+               year = 2026,
+              month = jun,
+             volume = {2026},
+             number = {6},
+                eid = {086},
+              pages = {086},
+                doi = {10.1088/1475-7516/2026/06/086},
+      archivePrefix = {arXiv},
+             eprint = {2510.09503},
+       primaryClass = {astro-ph.CO},
+             adsurl = {https://scixplorer.org/abs/2026JCAP...06..086C},
+            adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+    }
 
 
 If you have used the particle lightcone data, you may consider citing the `Box replication effect paper <https://scixplorer.org/abs/2024MNRAS.534.1205C/abstract>`_ for the special line-of-sight directions:
